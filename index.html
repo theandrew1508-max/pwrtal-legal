@@ -43,7 +43,7 @@
 <body>
 
 <h1>Privacy Policy for PWRtal</h1>
-<p class="eff-date">Effective date: December 19, 2026</p>
+<p class="eff-date">Effective date: December 24, 2026</p>
 
 <p>PWRtal ("the app") is a personal media-tracking app for logging the
 movies, TV shows (including anime), books (including manga and graphic
@@ -57,22 +57,39 @@ password, or with a link sent to your email. Sign-in is handled by our backend
 provider, Supabase, which stores your password only in a scrambled (hashed)
 form. We never see it.</p>
 
+<p><strong>Display name (optional).</strong> You can add a name to show at the
+top of your Profile instead of your email address. It can be a nickname, and
+the app works the same without one. It is stored with your sign-in details, no
+other user can see it, and you can change or clear it at any time.</p>
+
 <p><strong>Your library data.</strong> Everything you log in the app —
 titles, status, progress, dates, your own 0–10 scores, notes, and play
 history — is stored under your account so it syncs across your own devices.
-This data is entered by you and is visible only to you (there is no public
+This data is entered by you, and no other user can see it (there is no public
 profile or shared feed in the app today).</p>
+
+<p><strong>Feedback you send.</strong> If you use Send feedback, we store your
+message and its type, the app version, and whether you were on Android, iPhone
+or the web. It is linked to your account so we can follow it up.</p>
 
 <p><strong>Nothing else.</strong> PWRtal contains no analytics SDK, no
 advertising SDK, no crash-reporting SDK, and no tracking of any kind. We
 don't collect your location, contacts, device identifiers, or browsing
-history. The only Android permission the app requests is internet access,
-needed to sync your library and search for titles.</p>
+history. To show where a title is available, the app uses the country you
+choose in Profile or, if you haven't chosen one, the region in your device's
+language settings.</p>
+
+<h2>Permissions</h2>
+
+<ul>
+  <li><strong>Android:</strong> internet access, to sync your library and search for titles, and network state, to tell whether you are online.</li>
+  <li><strong>iPhone:</strong> permission to add to your photos, asked for only if you save a Year Wrapped card as an image. The app cannot see your existing photos.</li>
+</ul>
 
 <h2>How your data is stored</h2>
 
-<p>Your account and library data are stored in Supabase, a hosted database
-provider. We do not sell, rent, or share your data with third parties for
+<p>Your account, library and feedback are stored in Supabase, a hosted database
+provider, and are encrypted on the way there and back. We do not sell, rent, or share your data with third parties for
 advertising or marketing purposes.</p>
 
 <h2>Third-party services used for search</h2>
@@ -91,9 +108,21 @@ title details and cover art:</p>
   <li><strong>Audible</strong> (audible.com and its regional stores) — whether a book is on Audible in your country, when you open it. This goes through the app's own server, so Audible sees only the title, author and store, not your device.</li>
 </ul>
 
-<p>Only the search text you type, or the title and author being looked up (and, for availability, your country), is sent to these services — no account or
-personal information is included in these requests. Each provider's own
-privacy policy governs how they handle that request.</p>
+<p>Only the search text you type, or the details of the title being looked up
+(such as its name, author or catalogue number and, for some availability
+checks, your country), is sent to these services. Your name, email address and
+account are never included. Each provider's own privacy policy governs how they
+handle that request.</p>
+
+<h2>Images and fonts</h2>
+
+<p>Cover images load from the services above and their image hosts, or from
+any image address you add yourself. The app's fonts load from
+<strong>Google Fonts</strong>. None of these requests include your account or
+library data.</p>
+
+<p>As with any internet request, a service your device contacts directly can
+see your IP address.</p>
 
 <h2>Your choices</h2>
 
@@ -103,11 +132,12 @@ the app.</p>
 <h2>Deleting your account</h2>
 
 <p>You can permanently delete your account, and everything in it, from inside
-the app: <strong>Profile &rarr; Delete account</strong>.</p>
+the app: <strong>Profile &rarr; Account &rarr; Delete account</strong>. If
+the Account group is closed, tap it to open it.</p>
 
-<p>This removes your entries, every play and rating, your settings, any
-feedback you have sent, and the account itself. It is immediate and permanent
-&mdash; there is no recovery period and no backup to restore from, so please
+<p>This removes your entries, every play and rating, your settings, your
+display name, any feedback you have sent, and the account itself. It is immediate and permanent
+&mdash; there is no recovery period and we cannot restore it, so please
 export your data first if you want to keep a copy
 (<strong>Profile &rarr; Data &rarr; Export</strong>).</p>
 
